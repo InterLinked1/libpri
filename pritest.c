@@ -41,7 +41,7 @@
 #include <sys/ioctl.h>
 #include <stdlib.h>
 #include <unistd.h>
-#include <sys/signal.h>
+#include <signal.h>
 #include <sys/select.h>
 #include <sys/wait.h>
 #include <sys/resource.h>
